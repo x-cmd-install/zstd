@@ -14,14 +14,14 @@ x install zstd
 
 ## Code insight
 
-Total: **124,462** lines of code across **424** files in the top 5 languages.
+Total: **124,846** lines of code across **425** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 84,415 | 16,961 | 13,885 | 151 |
-| CHeader | 12,794 | 12,165 | 3,181 | 117 |
+| C | 84,481 | 16,970 | 13,890 | 151 |
+| CHeader | 12,795 | 12,169 | 3,181 | 117 |
 | VisualStudioProject | 6,030 | 0 | 0 | 15 |
-| Sh | 5,327 | 1,226 | 1,180 | 128 |
+| Sh | 5,644 | 1,230 | 1,209 | 129 |
 | Python | 3,298 | 294 | 523 | 13 |
 
 ## OpenSSF Scorecard
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 28,452 · **Forks**: 2,736 · **Open issues**: 1,627 · **Contributors**: 422
+- **Stars**: 28,477 · **Forks**: 2,737 · **Open issues**: 1,640 · **Contributors**: 423
 
 ## Totals (cumulative)
 
-- **Releases**: 69 · **Merged PRs**: 2727 · **Open PRs**: 172 · **Closed issues**: 1443 · **Open issues**: 184 · **Commits**: 11794
+- **Releases**: 69 · **Merged PRs**: 2732 · **Open PRs**: 174 · **Closed issues**: 1454 · **Open issues**: 186 · **Commits**: 11802
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-05 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-07 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-09 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-14 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-05 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-06 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-06 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-08 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-10 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-15 | 2 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for zstd lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:43:02Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:50:07Z._
