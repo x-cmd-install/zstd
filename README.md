@@ -14,12 +14,12 @@ x install zstd
 
 ## Code insight
 
-Total: **125,730** lines of code across **427** files in the top 5 languages.
+Total: **126,692** lines of code across **427** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 85,164 | 17,091 | 13,948 | 151 |
-| CHeader | 12,809 | 12,188 | 3,183 | 117 |
+| C | 85,238 | 17,095 | 13,955 | 151 |
+| CHeader | 12,889 | 12,227 | 3,192 | 117 |
 | VisualStudioProject | 6,030 | 0 | 0 | 15 |
 | Sh | 5,770 | 1,242 | 1,221 | 131 |
 | Python | 3,298 | 294 | 523 | 13 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.6.0` (2026-11-23)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-10
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 28,560 · **Forks**: 2,751 · **Open issues**: 1,645 · **Contributors**: 432
+- **Stars**: 28,567 · **Forks**: 2,752 · **Open issues**: 1,645 · **Contributors**: 434
 
 ## Totals (cumulative)
 
-- **Releases**: 69 · **Merged PRs**: 2752 · **Open PRs**: 171 · **Closed issues**: 1461 · **Open issues**: 184 · **Commits**: 11834
+- **Releases**: 69 · **Merged PRs**: 2753 · **Open PRs**: 173 · **Closed issues**: 1461 · **Open issues**: 184 · **Commits**: 11840
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-11 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-11 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-13 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-15 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-20 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-11 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-12 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-12 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-14 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-16 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-21 | 2 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for zstd lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:29:58Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:22:16Z._
