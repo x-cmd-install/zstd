@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 28,567 · **Forks**: 2,752 · **Open issues**: 1,645 · **Contributors**: 434
+- **Stars**: 28,559 · **Forks**: 2,751 · **Open issues**: 1,647 · **Contributors**: 434
 
 ## Totals (cumulative)
 
-- **Releases**: 69 · **Merged PRs**: 2753 · **Open PRs**: 173 · **Closed issues**: 1461 · **Open issues**: 184 · **Commits**: 11840
+- **Releases**: 69 · **Merged PRs**: 2753 · **Open PRs**: 177 · **Closed issues**: 1462 · **Open issues**: 185 · **Commits**: 11840
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-12 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-12 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-14 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-16 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-21 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-12 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-13 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-13 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-15 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-17 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-22 | 2 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -79,6 +79,25 @@ Lowest-scoring checks:
 | [zstd-v1.6.0-win32.zip](https://github.com/facebook/zstd/releases/download/v1.6.0/zstd-v1.6.0-win32.zip) | 1.5 MiB | `native/win/x64` |
 | [zstd-v1.6.0-win64.zip](https://github.com/facebook/zstd/releases/download/v1.6.0/zstd-v1.6.0-win64.zip) | 1.5 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **339** distros on [repology.org](https://repology.org/project/zstd). **139** are ✅ on the latest upstream release, **146** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.5.7` | 🪦 legacy |
+| Debian 14 | `1.5.7` | 🪦 legacy |
+| Debian 13 | `1.5.7` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.5.7` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.5.5` | ⚠️ outdated |
+| Arch | `1.6.0` | ✅ latest |
+| Homebrew | `1.6.0` | ✅ latest |
+| Fedora rawhide | `1.6.0` | ✅ latest |
+| Nix unstable | `1.5.7` | ⚠️ outdated |
+| Void | `1.6.0` | ✅ latest |
+| Alpine edge | `1.6.0` | ✅ latest |
+| openSUSE Tumbleweed | `1.5.7` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for zstd lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `zstd` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -88,4 +107,4 @@ Install metadata for zstd lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:22:16Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:22:45Z._
