@@ -1,123 +1,155 @@
-- repo: homebrew
+- repo: hpux_11_31
+  subrepo: hppa_32
   srcname: zstd
+  binname: zstd
+  visiblename: zstd
+  version: 1.4.5
+  origversion: null
+  status: legacy
+  vulnerable: true
+- repo: slackwarearm_15_0
+  subrepo: slackware
+  binname: zstd
+  visiblename: zstd
+  version: 1.5.2
+  origversion: null
+  status: legacy
+  maintainers:
+    - volkerdi@slackware.com
+- repo: manjaro_stable
+  subrepo: core
+  srcname: zstd
+  binname: zstd
+  visiblename: zstd
+  version: 1.5.7
+  origversion: 1.5.7-3
+  status: outdated
+  summary: Zstandard - Fast real-time compression algorithm
+  licenses:
+    - BSD-3-Clause
+    - GPL-2.0-only
+- repo: manjaro_testing
+  subrepo: core
+  srcname: zstd
+  binname: zstd
   visiblename: zstd
   version: 1.6.0
-  origversion: null
+  origversion: 1.6.0-1
   status: newest
-  summary: Zstandard is a real-time compression algorithm
-- repo: homebrew
+  summary: Zstandard - Fast real-time compression algorithm
+  licenses:
+    - BSD-3-Clause
+    - GPL-2.0-only
+- repo: manjaro_testing
+  subrepo: multilib
+  srcname: lib32-zstd
+  binname: lib32-zstd
+  visiblename: lib32-zstd
+  version: 1.6.0
+  origversion: 1.6.0-1
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm (32-bit)
+  licenses:
+    - BSD-3-Clause
+    - GPL-2.0-only
+- repo: manjaro_unstable
+  subrepo: core
   srcname: zstd
+  binname: zstd
   visiblename: zstd
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Zstandard is a real-time compression algorithm
-- repo: hpux_11_31
-  subrepo: ia64_64
-  srcname: zstd
+  version: 1.6.0
+  origversion: 1.6.0-1
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm
+  licenses:
+    - BSD-3-Clause
+    - GPL-2.0-only
+- repo: manjaro_unstable
+  subrepo: multilib
+  srcname: lib32-zstd
+  binname: lib32-zstd
+  visiblename: lib32-zstd
+  version: 1.6.0
+  origversion: 1.6.0-1
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm (32-bit)
+  licenses:
+    - BSD-3-Clause
+    - GPL-2.0-only
+- repo: slackware64_current
+  subrepo: slackware64
   binname: zstd
   visiblename: zstd
   version: 1.6.0
   origversion: null
   status: newest
-- repo: stalix
-  srcname: bin/zstd
-  binname: bin/zstd
-  visiblename: bin/zstd
-  version: 1.5.7
-  origversion: null
-  status: outdated
   maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
-- repo: stalix
-  srcname: lib/zstd
-  binname: lib/zstd
-  visiblename: lib/zstd
-  version: 1.5.7
-  origversion: null
-  status: outdated
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - lib
-- repo: stalix_dev
-  srcname: bin/zstd
-  binname: bin/zstd
-  visiblename: bin/zstd
+    - volkerdi@slackware.com
+- repo: slackwarearm_15_0
+  subrepo: patches
+  binname: zstd
+  visiblename: zstd
   version: 1.6.0
   origversion: null
   status: newest
   maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
-- repo: stalix_dev
-  srcname: lib/zstd
-  binname: lib/zstd
-  visiblename: lib/zstd
-  version: 1.6.0
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - lib
-- repo: conancenter
+    - volkerdi@slackware.com
+- repo: amazon_2
   srcname: zstd
-  visiblename: zstd
-  version: 1.5.0
-  origversion: null
-  status: legacy
-- repo: conancenter
-  srcname: zstd
-  visiblename: zstd
-  version: 1.5.6
-  origversion: null
-  status: legacy
-- repo: almalinux_9
-  subrepo: BaseOS
-  srcname: zstd
-  binnames:
-    - zstd-debugsource
-    - zstd-debuginfo
-    - libzstd-static
-    - libzstd-devel
-    - libzstd
-    - zstd
   visiblename: zstd
   version: 1.5.5
-  origversion: 1.5.5-1.el9
+  origversion: 1.5.5-1.amzn2.0.2
   status: outdated
   summary: Zstd compression library
-  maintainers:
-    - packager@almalinux.org
   licenses:
     - BSD and GPLv2
   categories:
     - Unspecified
-- repo: crux_37
-  subrepo: core
-  srcname: zstd
-  visiblename: zstd
-  version: 1.5.7
+- repo: stalix_dev
+  srcname: lib/zstd
+  binname: lib/zstd
+  visiblename: lib/zstd
+  version: 1.6.0
   origversion: null
-  status: outdated
-  summary: Real-time compression algorithm with high compression ratios
+  status: newest
   maintainers:
-    - core-ports@crux.nu
-- repo: aixtoolbox
+    - anton@samokhvalov.xyz
+  categories:
+    - lib
+- repo: amazon_2
   srcname: zstd
   visiblename: zstd
-  version: 1.5.7
-  origversion: 1.5.7-100
+  version: 1.5.2
+  origversion: 1.5.2-1.amzn2
+  status: legacy
+  summary: Zstd compression library
+  licenses:
+    - BSD and GPLv2
+  categories:
+    - Unspecified
+- repo: amazon_2
+  srcname: zstd
+  visiblename: zstd
+  version: 1.5.5
+  origversion: 1.5.5-1.amzn2.0.1
   status: outdated
   summary: Zstd compression library
   licenses:
     - BSD and GPLv2
   categories:
     - Unspecified
+- repo: aosc
+  srcname: core-libs/zstd
+  binname: zstd
+  visiblename: zstd
+  version: 1.5.7
+  origversion: 1.5.7-3
+  status: outdated
+  summary: Zstandard - Fast real-time compression algorithm
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - utils
 - repo: adelie_current
   subrepo: system
   srcname: zstd
@@ -180,58 +212,59 @@
   licenses:
     - BSD-3-Clause
     - GPL-2.0-only
-- repo: alpine_3_17
-  subrepo: main
+- repo: aixtoolbox
   srcname: zstd
-  binname: zstd-doc
-  visiblename: zstd-doc
-  version: 1.5.5
-  origversion: 1.5.5-r0
-  status: outdated
-  summary: Zstandard - Fast real-time compression algorithm (documentation)
-  maintainers:
-    - alice@ayaya.dev
+  visiblename: zstd
+  version: 1.6.0
+  origversion: 1.6.0-1
+  status: newest
+  summary: Zstd compression library
   licenses:
-    - BSD-3-Clause GPL-2.0-or-later
-- repo: alpine_3_17
-  subrepo: main
+    - BSD-3-Clause OR GPL-2.0-only
+  categories:
+    - Unspecified
+- repo: almalinux_9
+  subrepo: BaseOS
   srcname: zstd
-  binname: zstd-dev
-  visiblename: zstd-dev
-  version: 1.5.5
-  origversion: 1.5.5-r0
-  status: outdated
-  summary: Zstandard - Fast real-time compression algorithm (development files)
-  maintainers:
-    - alice@ayaya.dev
-  licenses:
-    - BSD-3-Clause GPL-2.0-or-later
-- repo: alpine_3_17
-  subrepo: main
-  srcname: zstd
-  binname: zstd
+  binnames:
+    - zstd-debugsource
+    - zstd-debuginfo
+    - libzstd-static
+    - libzstd-devel
+    - libzstd
+    - zstd
   visiblename: zstd
   version: 1.5.5
-  origversion: 1.5.5-r0
+  origversion: 1.5.5-1.el9
   status: outdated
-  summary: Zstandard - Fast real-time compression algorithm
+  summary: Zstd compression library
   maintainers:
-    - alice@ayaya.dev
+    - packager@almalinux.org
   licenses:
-    - BSD-3-Clause GPL-2.0-or-later
-- repo: alpine_3_17
-  subrepo: main
+    - BSD and GPLv2
+  categories:
+    - Unspecified
+- repo: almalinux_9
+  subrepo: BaseOS
   srcname: zstd
-  binname: zstd-libs
-  visiblename: zstd-libs
+  binnames:
+    - zstd-debugsource
+    - zstd-debuginfo
+    - libzstd-static
+    - libzstd-devel
+    - libzstd
+    - zstd
+  visiblename: zstd
   version: 1.5.5
-  origversion: 1.5.5-r0
+  origversion: 1.5.5-1.el9_9.1
   status: outdated
-  summary: Zstandard - Fast real-time compression algorithm (libraries)
+  summary: Zstd compression library
   maintainers:
-    - alice@ayaya.dev
+    - packager@almalinux.org
   licenses:
-    - BSD-3-Clause GPL-2.0-or-later
+    - BSD and GPLv2
+  categories:
+    - Unspecified
 - repo: alpine_3_18
   subrepo: main
   srcname: zstd
@@ -345,6 +378,534 @@
   origversion: 1.5.5-r8
   status: outdated
   summary: Zstandard - Fast real-time compression algorithm (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: alpine_3_19
+  subrepo: main
+  srcname: zstd
+  binname: zstd-frugal
+  visiblename: zstd-frugal
+  version: 1.5.5
+  origversion: 1.5.5-r8
+  status: outdated
+  summary: Zstandard - Fast real-time compression algorithm (frugal cli)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: alpine_3_19
+  subrepo: main
+  srcname: zstd
+  binname: zstd-libs
+  visiblename: zstd-libs
+  version: 1.5.5
+  origversion: 1.5.5-r8
+  status: outdated
+  summary: Zstandard - Fast real-time compression algorithm (libraries)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: alpine_3_19
+  subrepo: main
+  srcname: zstd
+  binname: zstd-static
+  visiblename: zstd-static
+  version: 1.5.5
+  origversion: 1.5.5-r8
+  status: outdated
+  summary: Zstandard - Fast real-time compression algorithm (static library)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: alpine_3_20
+  subrepo: main
+  srcname: zstd
+  binname: zstd
+  visiblename: zstd
+  version: 1.5.6
+  origversion: 1.5.6-r0
+  status: outdated
+  summary: Zstandard - Fast real-time compression algorithm
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: alpine_3_20
+  subrepo: main
+  srcname: zstd
+  binname: zstd-dev
+  visiblename: zstd-dev
+  version: 1.5.6
+  origversion: 1.5.6-r0
+  status: outdated
+  summary: Zstandard - Fast real-time compression algorithm (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: alpine_3_20
+  subrepo: main
+  srcname: zstd
+  binname: zstd-doc
+  visiblename: zstd-doc
+  version: 1.5.6
+  origversion: 1.5.6-r0
+  status: outdated
+  summary: Zstandard - Fast real-time compression algorithm (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: alpine_3_20
+  subrepo: main
+  srcname: zstd
+  binname: zstd-frugal
+  visiblename: zstd-frugal
+  version: 1.5.6
+  origversion: 1.5.6-r0
+  status: outdated
+  summary: Zstandard - Fast real-time compression algorithm (frugal cli)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: alpine_3_20
+  subrepo: main
+  srcname: zstd
+  binname: zstd-libs
+  visiblename: zstd-libs
+  version: 1.5.6
+  origversion: 1.5.6-r0
+  status: outdated
+  summary: Zstandard - Fast real-time compression algorithm (libraries)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: aosc
+  srcname: core-libs/zstd
+  binname: zstd-static
+  visiblename: zstd-static
+  version: 1.5.7
+  origversion: 1.5.7-3
+  status: outdated
+  summary: Zstandard - Fast real-time compression algorithm (static library)
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - utils
+- repo: alpine_3_20
+  subrepo: main
+  srcname: zstd
+  binname: zstd-static
+  visiblename: zstd-static
+  version: 1.5.6
+  origversion: 1.5.6-r0
+  status: outdated
+  summary: Zstandard - Fast real-time compression algorithm (static library)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: alpine_3_21
+  subrepo: main
+  srcname: zstd
+  binname: zstd
+  visiblename: zstd
+  version: 1.6.0
+  origversion: 1.6.0-r1
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: alpine_3_21
+  subrepo: main
+  srcname: zstd
+  binname: zstd-dev
+  visiblename: zstd-dev
+  version: 1.6.0
+  origversion: 1.6.0-r1
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: alpine_3_21
+  subrepo: main
+  srcname: zstd
+  binname: zstd-doc
+  visiblename: zstd-doc
+  version: 1.6.0
+  origversion: 1.6.0-r1
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: alpine_3_21
+  subrepo: main
+  srcname: zstd
+  binname: zstd-frugal
+  visiblename: zstd-frugal
+  version: 1.6.0
+  origversion: 1.6.0-r1
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm (frugal cli)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: alpine_3_21
+  subrepo: main
+  srcname: zstd
+  binname: zstd-libs
+  visiblename: zstd-libs
+  version: 1.6.0
+  origversion: 1.6.0-r1
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm (libraries)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: alpine_3_21
+  subrepo: main
+  srcname: zstd
+  binname: zstd-static
+  visiblename: zstd-static
+  version: 1.6.0
+  origversion: 1.6.0-r1
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm (static library)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: alpine_3_22
+  subrepo: main
+  srcname: zstd
+  binname: zstd
+  visiblename: zstd
+  version: 1.6.0
+  origversion: 1.6.0-r1
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: alpine_3_22
+  subrepo: main
+  srcname: zstd
+  binname: zstd-dev
+  visiblename: zstd-dev
+  version: 1.6.0
+  origversion: 1.6.0-r1
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: alpine_3_22
+  subrepo: main
+  srcname: zstd
+  binname: zstd-doc
+  visiblename: zstd-doc
+  version: 1.6.0
+  origversion: 1.6.0-r1
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: aosc
+  srcname: runtime-optenv32/zstd+32
+  binname: zstd+32
+  visiblename: zstd+32
+  version: 1.5.6
+  origversion: null
+  status: outdated
+  summary: Zstandard - Fast real-time compression algorithm (32-bit x86 runtime)
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - utils
+- repo: alpine_3_22
+  subrepo: main
+  srcname: zstd
+  binname: zstd-frugal
+  visiblename: zstd-frugal
+  version: 1.6.0
+  origversion: 1.6.0-r1
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm (frugal cli)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: alpine_3_22
+  subrepo: main
+  srcname: zstd
+  binname: zstd-libs
+  visiblename: zstd-libs
+  version: 1.6.0
+  origversion: 1.6.0-r1
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm (libraries)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: alpine_3_22
+  subrepo: main
+  srcname: zstd
+  binname: zstd-static
+  visiblename: zstd-static
+  version: 1.6.0
+  origversion: 1.6.0-r1
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm (static library)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: alpine_3_23
+  subrepo: main
+  srcname: zstd
+  binname: zstd
+  visiblename: zstd
+  version: 1.6.0
+  origversion: 1.6.0-r1
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: alpine_3_23
+  subrepo: main
+  srcname: zstd
+  binname: zstd-dev
+  visiblename: zstd-dev
+  version: 1.6.0
+  origversion: 1.6.0-r1
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: alpine_3_23
+  subrepo: main
+  srcname: zstd
+  binname: zstd-doc
+  visiblename: zstd-doc
+  version: 1.6.0
+  origversion: 1.6.0-r1
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: alpine_3_23
+  subrepo: main
+  srcname: zstd
+  binname: zstd-frugal
+  visiblename: zstd-frugal
+  version: 1.6.0
+  origversion: 1.6.0-r1
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm (frugal cli)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: alpine_3_23
+  subrepo: main
+  srcname: zstd
+  binname: zstd-libs
+  visiblename: zstd-libs
+  version: 1.6.0
+  origversion: 1.6.0-r1
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm (libraries)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: alpine_3_23
+  subrepo: main
+  srcname: zstd
+  binname: zstd-static
+  visiblename: zstd-static
+  version: 1.6.0
+  origversion: 1.6.0-r1
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm (static library)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: alpine_3_24
+  subrepo: main
+  srcname: zstd
+  binname: zstd
+  visiblename: zstd
+  version: 1.6.0
+  origversion: 1.6.0-r1
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: crux_37
+  subrepo: core
+  srcname: zstd
+  visiblename: zstd
+  version: 1.5.7
+  origversion: null
+  status: outdated
+  summary: Real-time compression algorithm with high compression ratios
+  maintainers:
+    - core-ports@crux.nu
+- repo: alpine_3_24
+  subrepo: main
+  srcname: zstd
+  binname: zstd-dev
+  visiblename: zstd-dev
+  version: 1.6.0
+  origversion: 1.6.0-r1
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: alpine_3_24
+  subrepo: main
+  srcname: zstd
+  binname: zstd-doc
+  visiblename: zstd-doc
+  version: 1.6.0
+  origversion: 1.6.0-r1
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: alpine_3_24
+  subrepo: main
+  srcname: zstd
+  binname: zstd-frugal
+  visiblename: zstd-frugal
+  version: 1.6.0
+  origversion: 1.6.0-r1
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm (frugal cli)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: alpine_3_24
+  subrepo: main
+  srcname: zstd
+  binname: zstd-libs
+  visiblename: zstd-libs
+  version: 1.6.0
+  origversion: 1.6.0-r1
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm (libraries)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: alpine_3_24
+  subrepo: main
+  srcname: zstd
+  binname: zstd-static
+  visiblename: zstd-static
+  version: 1.6.0
+  origversion: 1.6.0-r1
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm (static library)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: alpine_3_25
+  subrepo: main
+  srcname: zstd
+  binname: zstd
+  visiblename: zstd
+  version: 1.6.0
+  origversion: 1.6.0-r1
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: alpine_3_25
+  subrepo: main
+  srcname: zstd
+  binname: zstd-dev
+  visiblename: zstd-dev
+  version: 1.6.0
+  origversion: 1.6.0-r1
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: alpine_3_25
+  subrepo: main
+  srcname: zstd
+  binname: zstd-doc
+  visiblename: zstd-doc
+  version: 1.6.0
+  origversion: 1.6.0-r1
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: alpine_3_25
+  subrepo: main
+  srcname: zstd
+  binname: zstd-frugal
+  visiblename: zstd-frugal
+  version: 1.6.0
+  origversion: 1.6.0-r1
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm (frugal cli)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause OR GPL-2.0-or-later
+- repo: alpine_3_25
+  subrepo: main
+  srcname: zstd
+  binname: zstd-libs
+  visiblename: zstd-libs
+  version: 1.6.0
+  origversion: 1.6.0-r1
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm (libraries)
   maintainers:
     - ncopa@alpinelinux.org
   licenses:
@@ -359,442 +920,7 @@
   summary: Real-time compression with high compression ratios.
   maintainers:
     - compat-32-ports@crux.nu
-- repo: alpine_3_19
-  subrepo: main
-  srcname: zstd
-  binname: zstd-frugal
-  visiblename: zstd-frugal
-  version: 1.5.5
-  origversion: 1.5.5-r8
-  status: outdated
-  summary: Zstandard - Fast real-time compression algorithm (frugal cli)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-3-Clause OR GPL-2.0-or-later
-- repo: alpine_3_19
-  subrepo: main
-  srcname: zstd
-  binname: zstd-libs
-  visiblename: zstd-libs
-  version: 1.5.5
-  origversion: 1.5.5-r8
-  status: outdated
-  summary: Zstandard - Fast real-time compression algorithm (libraries)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-3-Clause OR GPL-2.0-or-later
-- repo: alpine_3_19
-  subrepo: main
-  srcname: zstd
-  binname: zstd-static
-  visiblename: zstd-static
-  version: 1.5.5
-  origversion: 1.5.5-r8
-  status: outdated
-  summary: Zstandard - Fast real-time compression algorithm (static library)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-3-Clause OR GPL-2.0-or-later
-- repo: alpine_3_20
-  subrepo: main
-  srcname: zstd
-  binname: zstd
-  visiblename: zstd
-  version: 1.5.6
-  origversion: 1.5.6-r0
-  status: outdated
-  summary: Zstandard - Fast real-time compression algorithm
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-3-Clause OR GPL-2.0-or-later
-- repo: alpine_3_20
-  subrepo: main
-  srcname: zstd
-  binname: zstd-dev
-  visiblename: zstd-dev
-  version: 1.5.6
-  origversion: 1.5.6-r0
-  status: outdated
-  summary: Zstandard - Fast real-time compression algorithm (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-3-Clause OR GPL-2.0-or-later
-- repo: alpine_3_20
-  subrepo: main
-  srcname: zstd
-  binname: zstd-doc
-  visiblename: zstd-doc
-  version: 1.5.6
-  origversion: 1.5.6-r0
-  status: outdated
-  summary: Zstandard - Fast real-time compression algorithm (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-3-Clause OR GPL-2.0-or-later
-- repo: alpine_3_20
-  subrepo: main
-  srcname: zstd
-  binname: zstd-frugal
-  visiblename: zstd-frugal
-  version: 1.5.6
-  origversion: 1.5.6-r0
-  status: outdated
-  summary: Zstandard - Fast real-time compression algorithm (frugal cli)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-3-Clause OR GPL-2.0-or-later
-- repo: alpine_3_20
-  subrepo: main
-  srcname: zstd
-  binname: zstd-libs
-  visiblename: zstd-libs
-  version: 1.5.6
-  origversion: 1.5.6-r0
-  status: outdated
-  summary: Zstandard - Fast real-time compression algorithm (libraries)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-3-Clause OR GPL-2.0-or-later
-- repo: alpine_3_20
-  subrepo: main
-  srcname: zstd
-  binname: zstd-static
-  visiblename: zstd-static
-  version: 1.5.6
-  origversion: 1.5.6-r0
-  status: outdated
-  summary: Zstandard - Fast real-time compression algorithm (static library)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-3-Clause OR GPL-2.0-or-later
-- repo: aur
-  srcname: mingw-w64-zstd-static
-  binname: mingw-w64-zstd-static
-  visiblename: mingw-w64-zstd-static
-  version: 1.5.7
-  origversion: 1.5.7-1
-  status: outdated
-  summary: Zstandard - Fast real-time compression algorithm (mingw-w64)
-  maintainers:
-    - mangofizz@aur
-  licenses:
-    - BSD
-    - GPL2
-- repo: alpine_3_21
-  subrepo: main
-  srcname: zstd
-  binname: zstd
-  visiblename: zstd
-  version: 1.6.0
-  origversion: 1.6.0-r1
-  status: newest
-  summary: Zstandard - Fast real-time compression algorithm
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-3-Clause OR GPL-2.0-or-later
-- repo: alpine_3_21
-  subrepo: main
-  srcname: zstd
-  binname: zstd-dev
-  visiblename: zstd-dev
-  version: 1.6.0
-  origversion: 1.6.0-r1
-  status: newest
-  summary: Zstandard - Fast real-time compression algorithm (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-3-Clause OR GPL-2.0-or-later
-- repo: alpine_3_21
-  subrepo: main
-  srcname: zstd
-  binname: zstd-doc
-  visiblename: zstd-doc
-  version: 1.6.0
-  origversion: 1.6.0-r1
-  status: newest
-  summary: Zstandard - Fast real-time compression algorithm (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-3-Clause OR GPL-2.0-or-later
-- repo: alpine_3_21
-  subrepo: main
-  srcname: zstd
-  binname: zstd-frugal
-  visiblename: zstd-frugal
-  version: 1.6.0
-  origversion: 1.6.0-r1
-  status: newest
-  summary: Zstandard - Fast real-time compression algorithm (frugal cli)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-3-Clause OR GPL-2.0-or-later
-- repo: alpine_3_21
-  subrepo: main
-  srcname: zstd
-  binname: zstd-libs
-  visiblename: zstd-libs
-  version: 1.6.0
-  origversion: 1.6.0-r1
-  status: newest
-  summary: Zstandard - Fast real-time compression algorithm (libraries)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-3-Clause OR GPL-2.0-or-later
-- repo: alpine_3_21
-  subrepo: main
-  srcname: zstd
-  binname: zstd-static
-  visiblename: zstd-static
-  version: 1.6.0
-  origversion: 1.6.0-r1
-  status: newest
-  summary: Zstandard - Fast real-time compression algorithm (static library)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-3-Clause OR GPL-2.0-or-later
-- repo: alpine_3_22
-  subrepo: main
-  srcname: zstd
-  binname: zstd
-  visiblename: zstd
-  version: 1.6.0
-  origversion: 1.6.0-r1
-  status: newest
-  summary: Zstandard - Fast real-time compression algorithm
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-3-Clause OR GPL-2.0-or-later
-- repo: alpine_3_22
-  subrepo: main
-  srcname: zstd
-  binname: zstd-dev
-  visiblename: zstd-dev
-  version: 1.6.0
-  origversion: 1.6.0-r1
-  status: newest
-  summary: Zstandard - Fast real-time compression algorithm (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-3-Clause OR GPL-2.0-or-later
-- repo: alpine_3_22
-  subrepo: main
-  srcname: zstd
-  binname: zstd-doc
-  visiblename: zstd-doc
-  version: 1.6.0
-  origversion: 1.6.0-r1
-  status: newest
-  summary: Zstandard - Fast real-time compression algorithm (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-3-Clause OR GPL-2.0-or-later
-- repo: alpine_3_22
-  subrepo: main
-  srcname: zstd
-  binname: zstd-frugal
-  visiblename: zstd-frugal
-  version: 1.6.0
-  origversion: 1.6.0-r1
-  status: newest
-  summary: Zstandard - Fast real-time compression algorithm (frugal cli)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-3-Clause OR GPL-2.0-or-later
-- repo: conancenter
-  srcname: zstd
-  visiblename: zstd
-  version: 1.5.7
-  origversion: null
-  status: legacy
-- repo: alpine_3_22
-  subrepo: main
-  srcname: zstd
-  binname: zstd-libs
-  visiblename: zstd-libs
-  version: 1.6.0
-  origversion: 1.6.0-r1
-  status: newest
-  summary: Zstandard - Fast real-time compression algorithm (libraries)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-3-Clause OR GPL-2.0-or-later
-- repo: alpine_3_22
-  subrepo: main
-  srcname: zstd
-  binname: zstd-static
-  visiblename: zstd-static
-  version: 1.6.0
-  origversion: 1.6.0-r1
-  status: newest
-  summary: Zstandard - Fast real-time compression algorithm (static library)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-3-Clause OR GPL-2.0-or-later
-- repo: alpine_3_23
-  subrepo: main
-  srcname: zstd
-  binname: zstd
-  visiblename: zstd
-  version: 1.6.0
-  origversion: 1.6.0-r1
-  status: newest
-  summary: Zstandard - Fast real-time compression algorithm
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-3-Clause OR GPL-2.0-or-later
-- repo: alpine_3_23
-  subrepo: main
-  srcname: zstd
-  binname: zstd-dev
-  visiblename: zstd-dev
-  version: 1.6.0
-  origversion: 1.6.0-r1
-  status: newest
-  summary: Zstandard - Fast real-time compression algorithm (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-3-Clause OR GPL-2.0-or-later
-- repo: alpine_3_23
-  subrepo: main
-  srcname: zstd
-  binname: zstd-doc
-  visiblename: zstd-doc
-  version: 1.6.0
-  origversion: 1.6.0-r1
-  status: newest
-  summary: Zstandard - Fast real-time compression algorithm (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-3-Clause OR GPL-2.0-or-later
-- repo: alpine_3_23
-  subrepo: main
-  srcname: zstd
-  binname: zstd-frugal
-  visiblename: zstd-frugal
-  version: 1.6.0
-  origversion: 1.6.0-r1
-  status: newest
-  summary: Zstandard - Fast real-time compression algorithm (frugal cli)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-3-Clause OR GPL-2.0-or-later
-- repo: alpine_3_23
-  subrepo: main
-  srcname: zstd
-  binname: zstd-libs
-  visiblename: zstd-libs
-  version: 1.6.0
-  origversion: 1.6.0-r1
-  status: newest
-  summary: Zstandard - Fast real-time compression algorithm (libraries)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-3-Clause OR GPL-2.0-or-later
-- repo: alpine_3_23
-  subrepo: main
-  srcname: zstd
-  binname: zstd-static
-  visiblename: zstd-static
-  version: 1.6.0
-  origversion: 1.6.0-r1
-  status: newest
-  summary: Zstandard - Fast real-time compression algorithm (static library)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-3-Clause OR GPL-2.0-or-later
-- repo: alpine_3_24
-  subrepo: main
-  srcname: zstd
-  binname: zstd
-  visiblename: zstd
-  version: 1.6.0
-  origversion: 1.6.0-r1
-  status: newest
-  summary: Zstandard - Fast real-time compression algorithm
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-3-Clause OR GPL-2.0-or-later
-- repo: alpine_3_24
-  subrepo: main
-  srcname: zstd
-  binname: zstd-dev
-  visiblename: zstd-dev
-  version: 1.6.0
-  origversion: 1.6.0-r1
-  status: newest
-  summary: Zstandard - Fast real-time compression algorithm (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-3-Clause OR GPL-2.0-or-later
-- repo: alpine_3_24
-  subrepo: main
-  srcname: zstd
-  binname: zstd-doc
-  visiblename: zstd-doc
-  version: 1.6.0
-  origversion: 1.6.0-r1
-  status: newest
-  summary: Zstandard - Fast real-time compression algorithm (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-3-Clause OR GPL-2.0-or-later
-- repo: alpine_3_24
-  subrepo: main
-  srcname: zstd
-  binname: zstd-frugal
-  visiblename: zstd-frugal
-  version: 1.6.0
-  origversion: 1.6.0-r1
-  status: newest
-  summary: Zstandard - Fast real-time compression algorithm (frugal cli)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-3-Clause OR GPL-2.0-or-later
-- repo: alpine_3_24
-  subrepo: main
-  srcname: zstd
-  binname: zstd-libs
-  visiblename: zstd-libs
-  version: 1.6.0
-  origversion: 1.6.0-r1
-  status: newest
-  summary: Zstandard - Fast real-time compression algorithm (libraries)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-3-Clause OR GPL-2.0-or-later
-- repo: alpine_3_24
+- repo: alpine_3_25
   subrepo: main
   srcname: zstd
   binname: zstd-static
@@ -898,11 +1024,11 @@
     - zstd-debuginfo
   visiblename: zstd
   version: 1.5.5
-  origversion: 1.5.5-alt2
+  origversion: 1.5.5-alt3
   status: outdated
   summary: Zstd compression library and tools
   maintainers:
-    - ldv@altlinux.org
+    - sem@altlinux.org
   licenses:
     - BSD-3-Clause
   categories:
@@ -919,9 +1045,9 @@
     - zstd
     - zstd-debuginfo
   visiblename: zstd
-  version: 1.5.7
-  origversion: 1.5.7-alt2
-  status: outdated
+  version: 1.6.0
+  origversion: 1.6.0-alt3
+  status: newest
   summary: Zstd compression library and tools
   maintainers:
     - sem@altlinux.org
@@ -951,64 +1077,6 @@
     - BSD and GPLv2
   categories:
     - Unspecified
-- repo: amazon_2
-  srcname: zstd
-  visiblename: zstd
-  version: 1.5.2
-  origversion: 1.5.2-1.amzn2
-  status: legacy
-  summary: Zstd compression library
-  licenses:
-    - BSD and GPLv2
-  categories:
-    - Unspecified
-- repo: amazon_2
-  srcname: zstd
-  visiblename: zstd
-  version: 1.5.5
-  origversion: 1.5.5-1.amzn2.0.1
-  status: outdated
-  summary: Zstd compression library
-  licenses:
-    - BSD and GPLv2
-  categories:
-    - Unspecified
-- repo: aosc
-  srcname: core-libs/zstd
-  binname: zstd
-  visiblename: zstd
-  version: 1.5.7
-  origversion: 1.5.7-3
-  status: outdated
-  summary: Zstandard - Fast real-time compression algorithm
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - utils
-- repo: aosc
-  srcname: core-libs/zstd
-  binname: zstd-static
-  visiblename: zstd-static
-  version: 1.5.7
-  origversion: 1.5.7-3
-  status: outdated
-  summary: Zstandard - Fast real-time compression algorithm (static library)
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - utils
-- repo: aosc
-  srcname: runtime-optenv32/zstd+32
-  binname: zstd+32
-  visiblename: zstd+32
-  version: 1.5.6
-  origversion: null
-  status: outdated
-  summary: Zstandard - Fast real-time compression algorithm (32-bit x86 runtime)
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - utils
 - repo: apertis_v2024
   subrepo: v2024/target
   srcname: libzstd
@@ -1054,6 +1122,21 @@
   maintainers:
     - team+pkg-rpm@tracker.debian.org
     - roam@debian.org
+- repo: apertis_v2026
+  subrepo: v2026-security/target
+  srcname: libzstd
+  binnames:
+    - libzstd-dev
+    - libzstd1
+    - zstd
+    - libzstd1-udeb
+  visiblename: libzstd
+  version: 1.5.7
+  origversion: 1.5.7+dfsg-1+deb13u1+apertis1
+  status: outdated
+  maintainers:
+    - team+pkg-rpm@tracker.debian.org
+    - roam@debian.org
 - repo: apertis_v2027
   subrepo: v2027dev1/target
   srcname: libzstd
@@ -1070,6 +1153,18 @@
     - team+pkg-rpm@tracker.debian.org
     - roam@debian.org
 - repo: arch
+  subrepo: multilib
+  srcname: lib32-zstd
+  binname: lib32-zstd
+  visiblename: lib32-zstd
+  version: 1.6.0
+  origversion: 1.6.0-1
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm (32-bit)
+  licenses:
+    - BSD-3-Clause
+    - GPL-2.0-only
+- repo: arch
   subrepo: core
   srcname: zstd
   binname: zstd
@@ -1081,31 +1176,45 @@
   licenses:
     - BSD-3-Clause
     - GPL-2.0-only
-- repo: arch
-  subrepo: multilib
-  srcname: lib32-zstd
-  binname: lib32-zstd
-  visiblename: lib32-zstd
-  version: 1.5.7
-  origversion: 1.5.7-2
-  status: outdated
-  summary: Zstandard - Fast real-time compression algorithm (32-bit)
-  licenses:
-    - BSD-3-Clause
-    - GPL-2.0-only
 - repo: aur
   srcname: mingw-w64-zstd
   binname: mingw-w64-zstd
   visiblename: mingw-w64-zstd
-  version: 1.5.7
-  origversion: 1.5.7-2
-  status: outdated
+  version: 1.6.0
+  origversion: 1.6.0-1
+  status: newest
   summary: Zstandard - Fast real-time compression algorithm (mingw-w64)
   maintainers:
     - g3tchoo@aur
     - hurricanepootis@aur
   licenses:
     - BSD-3-Clause OR GPL-2.0-or-later
+- repo: aur
+  srcname: zstd-static
+  binname: zstd-static
+  visiblename: zstd-static
+  version: 1.6.0
+  origversion: 1.6.0-1
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm (with static lib)
+  maintainers:
+    - etabeta1@aur
+  licenses:
+    - BSD
+    - GPL2
+- repo: aur
+  srcname: mingw-w64-zstd-static
+  binname: mingw-w64-zstd-static
+  visiblename: mingw-w64-zstd-static
+  version: 1.5.7
+  origversion: 1.5.7-1
+  status: legacy
+  summary: Zstandard - Fast real-time compression algorithm (mingw-w64)
+  maintainers:
+    - mangofizz@aur
+  licenses:
+    - BSD
+    - GPL2
 - repo: aur
   srcname: android-aarch64-zstd
   binname: android-aarch64-zstd
@@ -1184,27 +1293,14 @@
   licenses:
     - custom:BSD3
     - GPL2
-- repo: aur
-  srcname: zstd-static
-  binname: zstd-static
-  visiblename: zstd-static
-  version: 1.6.0
-  origversion: 1.6.0-1
-  status: newest
-  summary: Zstandard - Fast real-time compression algorithm (with static lib)
-  maintainers:
-    - etabeta1@aur
-  licenses:
-    - BSD
-    - GPL2
 - repo: artix
   subrepo: system
   srcname: zstd
   binname: zstd
   visiblename: zstd
-  version: 1.5.7
-  origversion: 1.5.7-3
-  status: outdated
+  version: 1.6.0
+  origversion: 1.6.0-1
+  status: newest
   summary: Zstandard - Fast real-time compression algorithm
   licenses:
     - BSD-3-Clause
@@ -1214,22 +1310,10 @@
   srcname: lib32-zstd
   binname: lib32-zstd
   visiblename: lib32-zstd
-  version: 1.5.7
-  origversion: 1.5.7-2
-  status: outdated
-  summary: Zstandard - Fast real-time compression algorithm (32-bit)
-  licenses:
-    - BSD-3-Clause
-    - GPL-2.0-only
-- repo: artix_testing
-  subrepo: system-gremlins
-  srcname: zstd
-  binname: zstd
-  visiblename: zstd
   version: 1.6.0
   origversion: 1.6.0-1
   status: newest
-  summary: Zstandard - Fast real-time compression algorithm
+  summary: Zstandard - Fast real-time compression algorithm (32-bit)
   licenses:
     - BSD-3-Clause
     - GPL-2.0-only
@@ -1246,6 +1330,15 @@
   licenses:
     - BSD-3-Clause
     - GPL-2.0-or-later
+- repo: hpux_11_31
+  subrepo: ia64_64
+  srcname: zstd
+  binname: zstd
+  visiblename: zstd
+  version: 1.4.5
+  origversion: null
+  status: legacy
+  vulnerable: true
 - repo: centos_stream_9
   subrepo: BaseOS
   srcname: zstd
@@ -1420,9 +1513,9 @@
 - repo: chocolatey
   binname: zstandard
   visiblename: Zstandard
-  version: 1.5.7.20250308
+  version: 1.6.0.20261206
   origversion: null
-  status: outdated
+  status: untrusted
   summary: Fast real-time compression algorithm
 - repo: chromebrew
   srcname: musl_zstd
@@ -1436,18 +1529,18 @@
 - repo: chromebrew
   srcname: zstd
   visiblename: zstd
-  version: 1.5.7
+  version: 1.6.0
   origversion: null
-  status: legacy
+  status: newest
   summary: Zstandard - Fast real-time compression algorithm
   licenses:
     - BSD or GPL-2
 - repo: chromebrew
   srcname: zstd_static
   visiblename: zstd_static
-  version: 1.5.7-1
+  version: 1.6.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Zstandard - Fast real-time compression algorithm
   licenses:
     - BSD or GPL-2
@@ -1460,6 +1553,18 @@
 - repo: conancenter
   srcname: zstd
   visiblename: zstd
+  version: 1.5.7
+  origversion: null
+  status: legacy
+- repo: conancenter
+  srcname: zstd
+  visiblename: zstd
+  version: 1.5.6
+  origversion: null
+  status: legacy
+- repo: conancenter
+  srcname: zstd
+  visiblename: zstd
   version: 1.5.5
   origversion: null
   status: legacy
@@ -1469,6 +1574,20 @@
   version: 1.5.2
   origversion: null
   status: legacy
+- repo: conancenter
+  srcname: zstd
+  visiblename: zstd
+  version: 1.5.0
+  origversion: null
+  status: legacy
+- repo: hpux_11_31
+  subrepo: ia64_64
+  srcname: zstd
+  binname: zstd
+  visiblename: zstd
+  version: 1.6.0
+  origversion: null
+  status: newest
 - repo: crux_38
   subrepo: core
   srcname: zstd
@@ -1489,62 +1608,6 @@
   summary: Real-time compression with high compression ratios.
   maintainers:
     - compat-32-ports@crux.nu
-- repo: cygwin
-  srcname: mingw64-i686-zstd
-  binname: mingw64-i686-zstd
-  visiblename: mingw64-i686-zstd
-  version: 1.6.0
-  origversion: 1.6.0-1
-  status: newest
-  summary: Zstandard compression library for Win32 toolchain
-  maintainers:
-    - achim.gratz@cygwin
-  licenses:
-    - BSD-3-Clause AND GPL-2.0-only
-  categories:
-    - Devel
-- repo: cygwin
-  srcname: mingw64-i686-zstd
-  binname: mingw64-i686-zstd-debuginfo
-  visiblename: mingw64-i686-zstd-debuginfo
-  version: 1.6.0
-  origversion: 1.6.0-1
-  status: newest
-  summary: Zstandard compression library for Win32 toolchain
-  maintainers:
-    - achim.gratz@cygwin
-  licenses:
-    - BSD-3-Clause AND GPL-2.0-only
-  categories:
-    - Debug
-- repo: cygwin
-  srcname: mingw64-x86_64-zstd
-  binname: mingw64-x86_64-zstd
-  visiblename: mingw64-x86_64-zstd
-  version: 1.6.0
-  origversion: 1.6.0-1
-  status: newest
-  summary: Zstandard compression library for Win64 toolchain
-  maintainers:
-    - achim.gratz@cygwin
-  licenses:
-    - BSD-3-Clause AND GPL-2.0-only
-  categories:
-    - Devel
-- repo: cygwin
-  srcname: mingw64-x86_64-zstd
-  binname: mingw64-x86_64-zstd-debuginfo
-  visiblename: mingw64-x86_64-zstd-debuginfo
-  version: 1.6.0
-  origversion: 1.6.0-1
-  status: newest
-  summary: Zstandard compression library for Win64 toolchain
-  maintainers:
-    - achim.gratz@cygwin
-  licenses:
-    - BSD-3-Clause AND GPL-2.0-only
-  categories:
-    - Debug
 - repo: cygwin
   srcname: zstd
   binname: libzstd-devel
@@ -1601,6 +1664,62 @@
     - BSD-3-Clause AND GPL-2.0-only
   categories:
     - Debug
+- repo: cygwin
+  srcname: mingw64-i686-zstd
+  binname: mingw64-i686-zstd
+  visiblename: mingw64-i686-zstd
+  version: 1.6.0
+  origversion: 1.6.0-1
+  status: newest
+  summary: Zstandard compression library for Win32 toolchain
+  maintainers:
+    - achim.gratz@cygwin
+  licenses:
+    - BSD-3-Clause AND GPL-2.0-only
+  categories:
+    - Devel
+- repo: cygwin
+  srcname: mingw64-i686-zstd
+  binname: mingw64-i686-zstd-debuginfo
+  visiblename: mingw64-i686-zstd-debuginfo
+  version: 1.6.0
+  origversion: 1.6.0-1
+  status: newest
+  summary: Zstandard compression library for Win32 toolchain
+  maintainers:
+    - achim.gratz@cygwin
+  licenses:
+    - BSD-3-Clause AND GPL-2.0-only
+  categories:
+    - Debug
+- repo: cygwin
+  srcname: mingw64-x86_64-zstd
+  binname: mingw64-x86_64-zstd
+  visiblename: mingw64-x86_64-zstd
+  version: 1.6.0
+  origversion: 1.6.0-1
+  status: newest
+  summary: Zstandard compression library for Win64 toolchain
+  maintainers:
+    - achim.gratz@cygwin
+  licenses:
+    - BSD-3-Clause AND GPL-2.0-only
+  categories:
+    - Devel
+- repo: cygwin
+  srcname: mingw64-x86_64-zstd
+  binname: mingw64-x86_64-zstd-debuginfo
+  visiblename: mingw64-x86_64-zstd-debuginfo
+  version: 1.6.0
+  origversion: 1.6.0-1
+  status: newest
+  summary: Zstandard compression library for Win64 toolchain
+  maintainers:
+    - achim.gratz@cygwin
+  licenses:
+    - BSD-3-Clause AND GPL-2.0-only
+  categories:
+    - Debug
 - repo: debian_12
   subrepo: bookworm/main
   srcname: libzstd
@@ -1612,6 +1731,23 @@
   visiblename: libzstd
   version: 1.5.4
   origversion: 1.5.4+dfsg2-5
+  status: outdated
+  maintainers:
+    - team+pkg-rpm@tracker.debian.org
+    - roam@debian.org
+  categories:
+    - misc
+- repo: debian_12
+  subrepo: bookworm-security/main
+  srcname: libzstd
+  binnames:
+    - libzstd-dev
+    - libzstd1
+    - zstd
+    - libzstd1-udeb
+  visiblename: libzstd
+  version: 1.5.4
+  origversion: 1.5.4+dfsg2-5+deb12u1
   status: outdated
   maintainers:
     - team+pkg-rpm@tracker.debian.org
@@ -1635,23 +1771,21 @@
     - roam@debian.org
   categories:
     - misc
-- repo: debian_13
-  subrepo: trixie-security/main
-  srcname: libzstd
+- repo: ibmi
+  srcname: zstd
   binnames:
-    - libzstd-dev
+    - zstd-devel
     - libzstd1
     - zstd
-    - libzstd1-udeb
-  visiblename: libzstd
-  version: 1.5.7
-  origversion: 1.5.7+dfsg-1+deb13u1
+  visiblename: zstd
+  version: 1.5.2
+  origversion: 1.5.2-3
   status: outdated
-  maintainers:
-    - team+pkg-rpm@tracker.debian.org
-    - roam@debian.org
+  summary: A fast lossless compression algorithm
+  licenses:
+    - BSD-3-Clause
   categories:
-    - misc
+    - Unspecified
 - repo: debian_13
   subrepo: trixie/main
   srcname: libzstd
@@ -1669,14 +1803,23 @@
     - roam@debian.org
   categories:
     - misc
-- repo: haikuports_master
-  srcname: app-arch/zstd
-  visiblename: app-arch/zstd
+- repo: debian_13
+  subrepo: trixie-security/main
+  srcname: libzstd
+  binnames:
+    - libzstd-dev
+    - libzstd1
+    - zstd
+    - libzstd1-udeb
+  visiblename: libzstd
   version: 1.5.7
-  origversion: null
+  origversion: 1.5.7+dfsg-1+deb13u1
   status: outdated
+  maintainers:
+    - team+pkg-rpm@tracker.debian.org
+    - roam@debian.org
   categories:
-    - app-arch
+    - misc
 - repo: debian_14
   subrepo: forky/main
   srcname: libzstd
@@ -1688,7 +1831,7 @@
   visiblename: libzstd
   version: 1.5.7
   origversion: 1.5.7+dfsg-1
-  status: outdated
+  status: legacy
   maintainers:
     - team+pkg-rpm@tracker.debian.org
     - roam@debian.org
@@ -1705,7 +1848,7 @@
   visiblename: libzstd
   version: 1.5.7
   origversion: 1.5.7+dfsg-3
-  status: outdated
+  status: legacy
   maintainers:
     - team+pkg-rpm@tracker.debian.org
     - roam@debian.org
@@ -1722,7 +1865,24 @@
   visiblename: libzstd
   version: 1.5.7
   origversion: 1.5.7+dfsg-4
-  status: outdated
+  status: legacy
+  maintainers:
+    - team+pkg-rpm@tracker.debian.org
+    - roam@debian.org
+  categories:
+    - misc
+- repo: debian_14
+  subrepo: forky/main
+  srcname: libzstd
+  binnames:
+    - libzstd-dev
+    - libzstd1
+    - zstd
+    - libzstd1-udeb
+  visiblename: libzstd
+  version: 1.6.0
+  origversion: 1.6.0+dfsg-0.4
+  status: newest
   maintainers:
     - team+pkg-rpm@tracker.debian.org
     - roam@debian.org
@@ -1739,7 +1899,7 @@
   visiblename: libzstd
   version: 1.5.7
   origversion: 1.5.7+dfsg-1
-  status: outdated
+  status: legacy
   maintainers:
     - team+pkg-rpm@tracker.debian.org
     - roam@debian.org
@@ -1756,7 +1916,7 @@
   visiblename: libzstd
   version: 1.5.7
   origversion: 1.5.7+dfsg-3
-  status: outdated
+  status: legacy
   maintainers:
     - team+pkg-rpm@tracker.debian.org
     - roam@debian.org
@@ -1773,7 +1933,24 @@
   visiblename: libzstd
   version: 1.5.7
   origversion: 1.5.7+dfsg-4
-  status: outdated
+  status: legacy
+  maintainers:
+    - team+pkg-rpm@tracker.debian.org
+    - roam@debian.org
+  categories:
+    - misc
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: libzstd
+  binnames:
+    - libzstd-dev
+    - libzstd1
+    - zstd
+    - libzstd1-udeb
+  visiblename: libzstd
+  version: 1.6.0
+  origversion: 1.6.0+dfsg-0.4
+  status: newest
   maintainers:
     - team+pkg-rpm@tracker.debian.org
     - roam@debian.org
@@ -1820,9 +1997,9 @@
     - zstd
     - libzstd1-udeb
   visiblename: libzstd
-  version: 1.5.7
-  origversion: 1.5.7+dfsg-4
-  status: outdated
+  version: 1.6.0
+  origversion: 1.6.0+dfsg-0.4
+  status: newest
   maintainers:
     - team+pkg-rpm@tracker.debian.org
     - roam@debian.org
@@ -1889,59 +2066,6 @@
     - fallback-mnt-exherbo@repology
   categories:
     - app-arch
-- repo: fedora_39
-  subrepo: release
-  srcname: zstd
-  binnames:
-    - zstd
-    - libzstd
-    - libzstd-devel
-    - libzstd-static
-    - zstd-debuginfo
-    - zstd-debugsource
-  visiblename: zstd
-  version: 1.5.5
-  origversion: 1.5.5-4.fc39
-  status: legacy
-  summary: Zstd compression library
-  licenses:
-    - BSD-3-Clause AND GPL-2.0-only
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: release
-  srcname: mingw-zstd
-  binnames:
-    - mingw32-zstd
-    - mingw64-zstd
-  visiblename: mingw-zstd
-  version: 1.5.5
-  origversion: 1.5.5-2.fc39
-  status: outdated
-  summary: MinGW Windows zstd library
-  licenses:
-    - (BSD or GPLv2) and MIT
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: updates
-  srcname: zstd
-  binnames:
-    - zstd
-    - libzstd
-    - libzstd-devel
-    - libzstd-static
-    - zstd-debuginfo
-    - zstd-debugsource
-  visiblename: zstd
-  version: 1.5.6
-  origversion: 1.5.6-1.fc39
-  status: outdated
-  summary: Zstd compression library
-  licenses:
-    - BSD-3-Clause AND GPL-2.0-only
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: release
   srcname: zstd
@@ -1996,38 +2120,6 @@
   categories:
     - Unspecified
 - repo: fedora_41
-  subrepo: updates
-  srcname: zstd
-  binnames:
-    - zstd
-    - libzstd
-    - libzstd-devel
-    - libzstd-static
-  visiblename: zstd
-  version: 1.5.7
-  origversion: 1.5.7-1.fc41
-  status: outdated
-  summary: Zstd compression library
-  licenses:
-    - BSD-3-Clause AND GPL-2.0-only
-  categories:
-    - Unspecified
-- repo: fedora_41
-  subrepo: release
-  srcname: mingw-zstd
-  binnames:
-    - mingw32-zstd
-    - mingw64-zstd
-  visiblename: mingw-zstd
-  version: 1.5.6
-  origversion: 1.5.6-2.fc41
-  status: outdated
-  summary: MinGW Windows zstd library
-  licenses:
-    - BSD-3-Clause AND GPL-2.0-only
-  categories:
-    - Unspecified
-- repo: fedora_41
   subrepo: release
   srcname: zstd
   binnames:
@@ -2045,6 +2137,21 @@
   categories:
     - Unspecified
 - repo: fedora_41
+  subrepo: release
+  srcname: mingw-zstd
+  binnames:
+    - mingw32-zstd
+    - mingw64-zstd
+  visiblename: mingw-zstd
+  version: 1.5.6
+  origversion: 1.5.6-2.fc41
+  status: outdated
+  summary: MinGW Windows zstd library
+  licenses:
+    - BSD-3-Clause AND GPL-2.0-only
+  categories:
+    - Unspecified
+- repo: fedora_41
   subrepo: updates
   srcname: mingw-zstd
   binnames:
@@ -2055,6 +2162,23 @@
   origversion: 1.5.6-3.fc41
   status: outdated
   summary: MinGW Windows zstd library
+  licenses:
+    - BSD-3-Clause AND GPL-2.0-only
+  categories:
+    - Unspecified
+- repo: fedora_41
+  subrepo: updates
+  srcname: zstd
+  binnames:
+    - zstd
+    - libzstd
+    - libzstd-devel
+    - libzstd-static
+  visiblename: zstd
+  version: 1.5.7
+  origversion: 1.5.7-1.fc41
+  status: outdated
+  summary: Zstd compression library
   licenses:
     - BSD-3-Clause AND GPL-2.0-only
   categories:
@@ -2076,6 +2200,23 @@
     - BSD-3-Clause AND GPL-2.0-only
   categories:
     - Unspecified
+- repo: kali_rolling
+  subrepo: main
+  srcname: libzstd
+  binnames:
+    - libzstd-dev
+    - libzstd1
+    - zstd
+    - libzstd1-udeb
+  visiblename: libzstd
+  version: 1.5.7
+  origversion: 1.5.7+dfsg-4
+  status: outdated
+  maintainers:
+    - team+pkg-rpm@tracker.debian.org
+    - roam@debian.org
+  categories:
+    - misc
 - repo: fedora_42
   subrepo: release
   srcname: mingw-zstd
@@ -2085,6 +2226,21 @@
   visiblename: mingw-zstd
   version: 1.5.6
   origversion: 1.5.6-3.fc42
+  status: outdated
+  summary: MinGW Windows zstd library
+  licenses:
+    - BSD-3-Clause AND GPL-2.0-only
+  categories:
+    - Unspecified
+- repo: fedora_43
+  subrepo: release
+  srcname: mingw-zstd
+  binnames:
+    - mingw32-zstd
+    - mingw64-zstd
+  visiblename: mingw-zstd
+  version: 1.5.7
+  origversion: 1.5.7-2.fc43
   status: outdated
   summary: MinGW Windows zstd library
   licenses:
@@ -2108,20 +2264,7 @@
     - BSD-3-Clause AND GPL-2.0-only
   categories:
     - Unspecified
-- repo: msys2_msys2
-  subrepo: x86_64
-  srcname: zstd
-  binname: zstd
-  visiblename: zstd
-  version: 1.5.7
-  origversion: 1.5.7-1
-  status: outdated
-  summary: Zstandard - Fast real-time compression algorithm
-  licenses:
-    - BSD
-  categories:
-    - libraries
-- repo: fedora_43
+- repo: fedora_44
   subrepo: release
   srcname: mingw-zstd
   binnames:
@@ -2129,8 +2272,8 @@
     - mingw64-zstd
   visiblename: mingw-zstd
   version: 1.5.7
-  origversion: 1.5.7-2.fc43
-  status: outdated
+  origversion: 1.5.7-3.fc44
+  status: legacy
   summary: MinGW Windows zstd library
   licenses:
     - BSD-3-Clause AND GPL-2.0-only
@@ -2153,16 +2296,31 @@
     - BSD-3-Clause OR GPL-2.0-only
   categories:
     - Unspecified
+- repo: liguros_develop
+  srcname: app-arch/zstd
+  visiblename: app-arch/zstd
+  version: 1.6.0
+  origversion: null
+  status: newest
+  summary: zstd fast compression library
+  maintainers:
+    - base-system@gentoo.org
+  licenses:
+    - '|| ( BSD GPL-2 )'
+  categories:
+    - app-arch
 - repo: fedora_44
-  subrepo: release
+  subrepo: updates
   srcname: mingw-zstd
   binnames:
     - mingw32-zstd
     - mingw64-zstd
+    - mingw32-zstd-debuginfo
+    - mingw64-zstd-debuginfo
   visiblename: mingw-zstd
-  version: 1.5.7
-  origversion: 1.5.7-3.fc44
-  status: outdated
+  version: 1.6.0
+  origversion: 1.6.0-1.fc44
+  status: newest
   summary: MinGW Windows zstd library
   licenses:
     - BSD-3-Clause AND GPL-2.0-only
@@ -2187,6 +2345,23 @@
     - Unspecified
 - repo: fedora_45
   subrepo: release
+  srcname: mingw-zstd
+  binnames:
+    - mingw32-zstd
+    - mingw64-zstd
+    - mingw32-zstd-debuginfo
+    - mingw64-zstd-debuginfo
+  visiblename: mingw-zstd
+  version: 1.5.7
+  origversion: 1.5.7-4.fc45
+  status: legacy
+  summary: MinGW Windows zstd library
+  licenses:
+    - BSD-3-Clause AND GPL-2.0-only
+  categories:
+    - Unspecified
+- repo: fedora_45
+  subrepo: release
   srcname: zstd
   binnames:
     - zstd
@@ -2202,21 +2377,8 @@
     - BSD-3-Clause OR GPL-2.0-only
   categories:
     - Unspecified
-- repo: msys2_msys2
-  subrepo: x86_64
-  srcname: zstd
-  binname: libzstd-devel
-  visiblename: libzstd-devel
-  version: 1.5.7
-  origversion: 1.5.7-1
-  status: outdated
-  summary: zstd headers and libraries
-  licenses:
-    - BSD
-  categories:
-    - development
 - repo: fedora_45
-  subrepo: release
+  subrepo: updates
   srcname: mingw-zstd
   binnames:
     - mingw32-zstd
@@ -2224,9 +2386,9 @@
     - mingw32-zstd-debuginfo
     - mingw64-zstd-debuginfo
   visiblename: mingw-zstd
-  version: 1.5.7
-  origversion: 1.5.7-4.fc45
-  status: outdated
+  version: 1.6.0
+  origversion: 1.6.0-1.fc45
+  status: newest
   summary: MinGW Windows zstd library
   licenses:
     - BSD-3-Clause AND GPL-2.0-only
@@ -2249,6 +2411,35 @@
     - BSD-3-Clause OR GPL-2.0-only
   categories:
     - Unspecified
+- repo: manjaro_stable
+  subrepo: multilib
+  srcname: lib32-zstd
+  binname: lib32-zstd
+  visiblename: lib32-zstd
+  version: 1.5.7
+  origversion: 1.5.7-2
+  status: outdated
+  summary: Zstandard - Fast real-time compression algorithm (32-bit)
+  licenses:
+    - BSD-3-Clause
+    - GPL-2.0-only
+- repo: fedora_rawhide
+  subrepo: development
+  srcname: mingw-zstd
+  binnames:
+    - mingw32-zstd
+    - mingw64-zstd
+    - mingw32-zstd-debuginfo
+    - mingw64-zstd-debuginfo
+  visiblename: mingw-zstd
+  version: 1.6.0
+  origversion: 1.6.0-1.fc46
+  status: newest
+  summary: MinGW Windows zstd library
+  licenses:
+    - BSD-3-Clause AND GPL-2.0-only
+  categories:
+    - Unspecified
 - repo: fedora_rawhide
   subrepo: development
   srcname: zstd
@@ -2266,30 +2457,13 @@
     - BSD-3-Clause OR GPL-2.0-only
   categories:
     - Unspecified
-- repo: fedora_rawhide
-  subrepo: development
-  srcname: mingw-zstd
-  binnames:
-    - mingw32-zstd
-    - mingw64-zstd
-    - mingw32-zstd-debuginfo
-    - mingw64-zstd-debuginfo
-  visiblename: mingw-zstd
-  version: 1.5.7
-  origversion: 1.5.7-4.fc45
-  status: outdated
-  summary: MinGW Windows zstd library
-  licenses:
-    - BSD-3-Clause AND GPL-2.0-only
-  categories:
-    - Unspecified
 - repo: freebsd
   srcname: archivers/zstd
   binname: zstd
   visiblename: archivers/zstd
-  version: 1.5.7
-  origversion: 1.5.7_3
-  status: outdated
+  version: 1.6.0
+  origversion: 1.6.0_1
+  status: newest
   summary: Fast real-time compression algorithm
   maintainers:
     - sunpoet@freebsd.org
@@ -2344,17 +2518,17 @@
   srcname: zstd
   binname: zstd
   visiblename: zstd
-  version: 1.5.6
+  version: 1.5.7
   origversion: null
-  status: legacy
+  status: outdated
   summary: Zstandard real-time compression algorithm
 - repo: gnuguix
   srcname: zstd
   binname: zstd
   visiblename: zstd
-  version: 1.5.7
+  version: 1.5.6
   origversion: null
-  status: outdated
+  status: legacy
   summary: Zstandard real-time compression algorithm
 - repo: gobolinux
   srcname: Zstd
@@ -2365,54 +2539,30 @@
   summary: Fast real-time compression algorithm
   licenses:
     - BSD/GPL
-- repo: ibmi
-  srcname: zstd
-  binnames:
-    - zstd
-    - libzstd1
-    - zstd-devel
-  visiblename: zstd
-  version: 1.5.2
-  origversion: 1.5.2-3
-  status: outdated
-  summary: A fast lossless compression algorithm
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - Unspecified
-- repo: kali_rolling
-  subrepo: main
-  srcname: libzstd
-  binnames:
-    - libzstd-dev
-    - libzstd1
-    - zstd
-    - libzstd1-udeb
-  visiblename: libzstd
+- repo: haikuports_master
+  srcname: app-arch/zstd
+  visiblename: app-arch/zstd
   version: 1.5.7
-  origversion: 1.5.7+dfsg-4
+  origversion: null
   status: outdated
-  maintainers:
-    - team+pkg-rpm@tracker.debian.org
-    - roam@debian.org
   categories:
-    - misc
+    - app-arch
+- repo: homebrew
+  srcname: zstd
+  visiblename: zstd
+  version: 1.6.0
+  origversion: null
+  status: newest
+  summary: Zstandard is a real-time compression algorithm
+- repo: homebrew
+  srcname: zstd
+  visiblename: zstd
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Zstandard is a real-time compression algorithm
 - repo: kaos
   subrepo: core
-  srcname: zstd
-  binname: zstd
-  visiblename: zstd
-  version: 1.5.7
-  origversion: 1.5.7-1
-  status: outdated
-  summary: Zstandard is a real-time compression algorithm, providing high compression ratios.
-  maintainers:
-    - demm@kaosx.us
-  licenses:
-    - BSD
-    - GPL2
-- repo: kaos_build
-  subrepo: build
   srcname: zstd
   binname: zstd
   visiblename: zstd
@@ -2460,19 +2610,17 @@
     - '|| ( BSD GPL-2 )'
   categories:
     - app-arch
-- repo: liguros_develop
-  srcname: app-arch/zstd
-  visiblename: app-arch/zstd
+- repo: stalix_dev
+  srcname: bin/zstd
+  binname: bin/zstd
+  visiblename: bin/zstd
   version: 1.6.0
   origversion: null
   status: newest
-  summary: zstd fast compression library
   maintainers:
-    - base-system@gentoo.org
-  licenses:
-    - '|| ( BSD GPL-2 )'
+    - anton@samokhvalov.xyz
   categories:
-    - app-arch
+    - bin
 - repo: liguros_develop
   srcname: app-arch/zstd
   visiblename: app-arch/zstd
@@ -2548,22 +2696,6 @@
     - Archiving/Compression
 - repo: mageia_cauldron
   subrepo: core/release
-  srcname: zstd
-  binnames:
-    - zstd
-    - libzstd1
-    - libzstd-devel
-  visiblename: zstd
-  version: 1.5.7
-  origversion: 1.5.7-3.mga11
-  status: outdated
-  summary: Zstd compression library
-  licenses:
-    - BSD and GPLv2
-  categories:
-    - Archiving/Compression
-- repo: mageia_cauldron
-  subrepo: core/release
   srcname: mingw-zstd
   binnames:
     - mingw32-zstd
@@ -2577,85 +2709,29 @@
     - (BSD or GPLv2) and MIT
   categories:
     - Development/Other
-- repo: manjaro_stable
-  subrepo: core
+- repo: mageia_cauldron
+  subrepo: core/release
   srcname: zstd
-  binname: zstd
-  visiblename: zstd
-  version: 1.5.7
-  origversion: 1.5.7-3
-  status: outdated
-  summary: Zstandard - Fast real-time compression algorithm
-  licenses:
-    - BSD-3-Clause
-    - GPL-2.0-only
-- repo: manjaro_stable
-  subrepo: multilib
-  srcname: lib32-zstd
-  binname: lib32-zstd
-  visiblename: lib32-zstd
-  version: 1.5.7
-  origversion: 1.5.7-2
-  status: outdated
-  summary: Zstandard - Fast real-time compression algorithm (32-bit)
-  licenses:
-    - BSD-3-Clause
-    - GPL-2.0-only
-- repo: manjaro_testing
-  subrepo: multilib
-  srcname: lib32-zstd
-  binname: lib32-zstd
-  visiblename: lib32-zstd
-  version: 1.5.7
-  origversion: 1.5.7-2
-  status: outdated
-  summary: Zstandard - Fast real-time compression algorithm (32-bit)
-  licenses:
-    - BSD-3-Clause
-    - GPL-2.0-only
-- repo: manjaro_testing
-  subrepo: core
-  srcname: zstd
-  binname: zstd
-  visiblename: zstd
-  version: 1.5.7
-  origversion: 1.5.7-3
-  status: outdated
-  summary: Zstandard - Fast real-time compression algorithm
-  licenses:
-    - BSD-3-Clause
-    - GPL-2.0-only
-- repo: manjaro_unstable
-  subrepo: core
-  srcname: zstd
-  binname: zstd
+  binnames:
+    - zstd
+    - libzstd1
+    - libzstd-devel
   visiblename: zstd
   version: 1.6.0
-  origversion: 1.6.0-1
+  origversion: 1.6.0-1.mga11
   status: newest
-  summary: Zstandard - Fast real-time compression algorithm
+  summary: Zstd compression library
   licenses:
-    - BSD-3-Clause
-    - GPL-2.0-only
-- repo: manjaro_unstable
-  subrepo: multilib
-  srcname: lib32-zstd
-  binname: lib32-zstd
-  visiblename: lib32-zstd
-  version: 1.5.7
-  origversion: 1.5.7-2
-  status: outdated
-  summary: Zstandard - Fast real-time compression algorithm (32-bit)
-  licenses:
-    - BSD-3-Clause
-    - GPL-2.0-only
+    - BSD and GPLv2
+  categories:
+    - Archiving/Compression
 - repo: msys2_clang64
   srcname: mingw-w64-zstd
   binname: mingw-w64-clang-x86_64-zstd
   visiblename: mingw-w64-clang-x86_64-zstd
-  version: 1.5.7
-  origversion: 1.5.7-2
-  status: outdated
+  version: 1.6.0
+  origversion: 1.6.0-1
+  status: newest
   summary: Zstandard - Fast real-time compression algorithm (mingw-w64)
   licenses:
     - spdx:BSD-3-Clause OR GPL-2.0-or-later
@@ -2663,9 +2739,9 @@
   srcname: mingw-w64-zstd
   binname: mingw-w64-clang-aarch64-zstd
   visiblename: mingw-w64-clang-aarch64-zstd
-  version: 1.5.7
-  origversion: 1.5.7-2
-  status: outdated
+  version: 1.6.0
+  origversion: 1.6.0-1
+  status: newest
   summary: Zstandard - Fast real-time compression algorithm (mingw-w64)
   licenses:
     - spdx:BSD-3-Clause OR GPL-2.0-or-later
@@ -2674,9 +2750,9 @@
   srcname: mingw-w64-zstd
   binname: mingw-w64-x86_64-zstd
   visiblename: mingw-w64-x86_64-zstd
-  version: 1.5.7
-  origversion: 1.5.7-2
-  status: outdated
+  version: 1.6.0
+  origversion: 1.6.0-1
+  status: newest
   summary: Zstandard - Fast real-time compression algorithm (mingw-w64)
   licenses:
     - spdx:BSD-3-Clause OR GPL-2.0-or-later
@@ -2685,9 +2761,9 @@
   srcname: mingw-w64-zstd
   binname: mingw-w64-i686-zstd
   visiblename: mingw-w64-i686-zstd
-  version: 1.5.7
-  origversion: 1.5.7-2
-  status: outdated
+  version: 1.6.0
+  origversion: 1.6.0-1
+  status: newest
   summary: Zstandard - Fast real-time compression algorithm (mingw-w64)
   licenses:
     - spdx:BSD-3-Clause OR GPL-2.0-or-later
@@ -2696,19 +2772,45 @@
   srcname: zstd
   binname: libzstd
   visiblename: libzstd
-  version: 1.5.7
-  origversion: 1.5.7-1
-  status: outdated
+  version: 1.6.0
+  origversion: 1.6.0-1
+  status: newest
   summary: Zstandard - Fast real-time compression algorithm
   licenses:
-    - BSD
+    - spdx:BSD-3-Clause OR GPL-2.0-only
+- repo: msys2_msys2
+  subrepo: x86_64
+  srcname: zstd
+  binname: zstd
+  visiblename: zstd
+  version: 1.6.0
+  origversion: 1.6.0-1
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm
+  licenses:
+    - spdx:BSD-3-Clause OR GPL-2.0-only
+  categories:
+    - libraries
+- repo: msys2_msys2
+  subrepo: x86_64
+  srcname: zstd
+  binname: libzstd-devel
+  visiblename: libzstd-devel
+  version: 1.6.0
+  origversion: 1.6.0-1
+  status: newest
+  summary: zstd headers and libraries
+  licenses:
+    - spdx:BSD-3-Clause OR GPL-2.0-only
+  categories:
+    - development
 - repo: msys2_ucrt64
   srcname: mingw-w64-zstd
   binname: mingw-w64-ucrt-x86_64-zstd
   visiblename: mingw-w64-ucrt-x86_64-zstd
-  version: 1.5.7
-  origversion: 1.5.7-2
-  status: outdated
+  version: 1.6.0
+  origversion: 1.6.0-1
+  status: newest
   summary: Zstandard - Fast real-time compression algorithm (mingw-w64)
   licenses:
     - spdx:BSD-3-Clause OR GPL-2.0-or-later
@@ -2767,6 +2869,17 @@
     - fallback-mnt-nix@repology
   licenses:
     - BSD-3-Clause
+- repo: nix_stable_26_11
+  srcname: zstd
+  visiblename: zstd
+  version: 1.6.0
+  origversion: null
+  status: newest
+  summary: Zstandard real-time compression algorithm
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - BSD-3-Clause
 - repo: nix_unstable
   srcname: zstd
   visiblename: zstd
@@ -2790,23 +2903,6 @@
     - bket@openbsd.org
   categories:
     - archivers
-- repo: openeuler_22_03_lts_sp1
-  srcname: zstd
-  binnames:
-    - zstd
-    - zstd-devel
-    - zstd-help
-    - zstd-debuginfo
-    - zstd-debugsource
-  visiblename: zstd
-  version: 1.5.0
-  origversion: 1.5.0-2.oe2203sp1
-  status: outdated
-  summary: A fast lossless compression algorithm
-  licenses:
-    - BSD and GPLv2
-  categories:
-    - Unspecified
 - repo: openeuler_22_03_lts_sp3
   srcname: zstd
   binnames:
@@ -2916,7 +3012,18 @@
   visiblename: zstd
   version: 1.5.7
   origversion: null
-  status: outdated
+  status: legacy
+  summary: Zstandard, or zstd for short, is a fast lossless compression algorithm, targeting real-time compression scenarios
+  categories:
+    - Applications/System Utilities
+- repo: openindiana
+  subrepo: hipster
+  srcname: zstd
+  binname: compress/zstd
+  visiblename: zstd
+  version: 1.6.0
+  origversion: null
+  status: newest
   summary: Zstandard, or zstd for short, is a fast lossless compression algorithm, targeting real-time compression scenarios
   categories:
     - Applications/System Utilities
@@ -3190,18 +3297,6 @@
     - aleksey.vasilenko@gmail.com
   categories:
     - utils
-- repo: parabola
-  subrepo: core
-  srcname: zstd
-  binname: zstd
-  visiblename: zstd
-  version: 1.5.7
-  origversion: 1.5.7-3
-  status: outdated
-  summary: Zstandard - Fast real-time compression algorithm
-  licenses:
-    - BSD-3-Clause
-    - GPL-2.0-only
 - repo: parrot
   subrepo: parrot/main
   srcname: libzstd
@@ -3312,27 +3407,17 @@
 - repo: pld
   srcname: zstd
   visiblename: zstd
-  version: 1.5.7
-  origversion: 1.5.7-2
-  status: outdated
+  version: 1.6.0
+  origversion: 1.6.0-1
+  status: newest
 - repo: ptxdist
   srcname: zstd
   visiblename: zstd
-  version: 1.5.7
+  version: 1.6.0
   origversion: null
-  status: outdated
+  status: newest
   licenses:
     - BSD-3-Clause OR GPL-2.0-only
-- repo: starkos
-  subrepo: main
-  srcname: zstd
-  visiblename: zstd
-  version: 1.6.0
-  origversion: 1.6.0-2
-  status: newest
-  summary: Zstandard - Fast real-time compression algorithm
-  maintainers:
-    - starkos@disroot.org
 - repo: pureos_landing
   subrepo: landing/main
   srcname: libzstd
@@ -3360,7 +3445,7 @@
     - libzstd1-udeb
   visiblename: libzstd
   version: 1.5.4
-  origversion: 1.5.4+dfsg2-5
+  origversion: 1.5.4+dfsg2-5+deb12u1
   status: outdated
   maintainers:
     - team+pkg-rpm@tracker.debian.org
@@ -3393,9 +3478,9 @@
     - zstd
     - libzstd1-udeb
   visiblename: libzstd
-  version: 1.5.7
-  origversion: 1.5.7+dfsg-4
-  status: outdated
+  version: 1.6.0
+  origversion: 1.6.0+dfsg-0.4
+  status: newest
   maintainers:
     - team+pkg-rpm@tracker.debian.org
     - roam@debian.org
@@ -3424,6 +3509,27 @@
   visiblename: zstd
   version: 1.5.5
   origversion: 1.5.5-1.el9
+  status: outdated
+  summary: Zstd compression library
+  maintainers:
+    - releng@rockylinux.org
+  licenses:
+    - BSD and GPLv2
+  categories:
+    - Unspecified
+- repo: rocky_9
+  subrepo: BaseOS
+  srcname: zstd
+  binnames:
+    - zstd
+    - libzstd
+    - libzstd-devel
+    - libzstd-static
+    - zstd-debuginfo
+    - zstd-debugsource
+  visiblename: zstd
+  version: 1.5.5
+  origversion: 1.5.5-1.el9_9.1
   status: outdated
   summary: Zstd compression library
   maintainers:
@@ -3516,9 +3622,9 @@
   subrepo: patches
   binname: zstd
   visiblename: zstd
-  version: 1.5.5
+  version: 1.6.0
   origversion: null
-  status: outdated
+  status: newest
   maintainers:
     - volkerdi@slackware.com
 - repo: slackware_current
@@ -3543,38 +3649,71 @@
   subrepo: patches
   binname: zstd
   visiblename: zstd
-  version: 1.5.5
-  origversion: null
-  status: outdated
-  maintainers:
-    - volkerdi@slackware.com
-- repo: slackware64_current
-  subrepo: slackware64
-  binname: zstd
-  visiblename: zstd
   version: 1.6.0
   origversion: null
   status: newest
   maintainers:
     - volkerdi@slackware.com
-- repo: slackwarearm_15_0
-  subrepo: slackware
+- repo: slitaz_i486
+  srcname: zstd
   binname: zstd
   visiblename: zstd
-  version: 1.5.2
+  version: 1.6.0
   origversion: null
-  status: legacy
+  status: newest
+  summary: Zstandard - Fast and efficient compression algorithm.
   maintainers:
-    - volkerdi@slackware.com
-- repo: slackwarearm_15_0
-  subrepo: patches
+    - pascal.bellard@slitaz.org
+  licenses:
+    - BSD
+    - GPL2
+  categories:
+    - base-system
+- repo: slitaz_i486
+  srcname: zstd
+  binname: zstd-dev
+  visiblename: zstd-dev
+  version: 1.6.0
+  origversion: null
+  status: newest
+  summary: Zstandard - Fast and efficient compression algorithm. (development files)
+  maintainers:
+    - pascal.bellard@slitaz.org
+  licenses:
+    - BSD
+    - GPL2
+  categories:
+    - development
+- repo: slitaz_x86_64
+  srcname: zstd
   binname: zstd
   visiblename: zstd
-  version: 1.5.5
+  version: 1.6.0
   origversion: null
-  status: outdated
+  status: newest
+  summary: Zstandard - Fast and efficient compression algorithm.
   maintainers:
-    - volkerdi@slackware.com
+    - pascal.bellard@slitaz.org
+  licenses:
+    - BSD
+    - GPL2
+  categories:
+    - base-system
+- repo: slitaz_x86_64
+  srcname: zstd
+  binname: zstd-dev
+  visiblename: zstd-dev
+  version: 1.6.0
+  origversion: null
+  status: newest
+  summary: Zstandard - Fast and efficient compression algorithm. (development files)
+  maintainers:
+    - pascal.bellard@slitaz.org
+  licenses:
+    - BSD
+    - GPL2
+  categories:
+    - development
 - repo: solus
   srcname: zstd
   binname: zstd
@@ -3678,13 +3817,45 @@
 - repo: spack
   srcname: zstd
   visiblename: zstd
-  version: 1.5.7
+  version: 1.6.0
   origversion: null
-  status: outdated
+  status: newest
   maintainers:
     - haampie@spack
   licenses:
     - BSD-3-Clause OR GPL-2.0-or-later
+- repo: stalix
+  srcname: bin/zstd
+  binname: bin/zstd
+  visiblename: bin/zstd
+  version: 1.6.0
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
+- repo: stalix
+  srcname: lib/zstd
+  binname: lib/zstd
+  visiblename: lib/zstd
+  version: 1.6.0
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - lib
+- repo: starkos
+  subrepo: main
+  srcname: zstd
+  visiblename: zstd
+  version: 1.6.0
+  origversion: 1.6.0-2
+  status: newest
+  summary: Zstandard - Fast real-time compression algorithm
+  maintainers:
+    - starkos@disroot.org
 - repo: starkos
   subrepo: multilib
   srcname: zstd-32
@@ -3728,7 +3899,7 @@
     - libzstd1-udeb
   visiblename: libzstd
   version: 1.5.5
-  origversion: 1.5.5+dfsg2-2build1.1
+  origversion: 1.5.5+dfsg2-2ubuntu0.1
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -3787,6 +3958,23 @@
   categories:
     - misc
 - repo: ubuntu_26_04
+  subrepo: resolute-updates/main
+  srcname: libzstd
+  binnames:
+    - libzstd-dev
+    - libzstd1
+    - zstd
+    - libzstd1-udeb
+  visiblename: libzstd
+  version: 1.5.7
+  origversion: 1.5.7+dfsg-3ubuntu0.1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - roam@debian.org
+  categories:
+    - misc
+- repo: ubuntu_26_04
   subrepo: resolute/main
   srcname: libzstd
   binnames:
@@ -3820,6 +4008,23 @@
     - roam@debian.org
   categories:
     - misc
+- repo: ubuntu_26_10
+  subrepo: stonking-updates/main
+  srcname: libzstd
+  binnames:
+    - libzstd-dev
+    - libzstd1
+    - zstd
+    - libzstd1-udeb
+  visiblename: libzstd
+  version: 1.5.7
+  origversion: 1.5.7+dfsg-4ubuntu0.1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - roam@debian.org
+  categories:
+    - misc
 - repo: ubuntu_27_04
   subrepo: tenacious/main
   srcname: libzstd
@@ -3832,6 +4037,23 @@
   version: 1.5.7
   origversion: 1.5.7+dfsg-4
   status: outdated
+  maintainers:
+    - team+pkg-rpm@tracker.debian.org
+    - roam@debian.org
+  categories:
+    - misc
+- repo: ubuntu_27_04_proposed
+  subrepo: tenacious-proposed/main
+  srcname: libzstd
+  binnames:
+    - libzstd-dev
+    - libzstd1
+    - zstd
+    - libzstd1-udeb
+  visiblename: libzstd
+  version: 1.6.0
+  origversion: 1.6.0+dfsg-0.4ubuntu2
+  status: newest
   maintainers:
     - team+pkg-rpm@tracker.debian.org
     - roam@debian.org
@@ -3947,7 +4169,16 @@
   visiblename: zstd
   version: 1.5.7
   origversion: null
-  status: outdated
+  status: legacy
+  summary: Zstandard - Fast real-time compression algorithm
+  licenses:
+    - BSD-3-Clause
+- repo: xrepo
+  srcname: zstd
+  visiblename: zstd
+  version: 1.6.0
+  origversion: null
+  status: newest
   summary: Zstandard - Fast real-time compression algorithm
   licenses:
     - BSD-3-Clause
@@ -3956,6 +4187,18 @@
   visiblename: zstd
   version: 1.3.3
   origversion: 1.3.3-1.amzn2.0.1
+  status: legacy
+  summary: Zstd compression library
+  licenses:
+    - BSD and GPLv2
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: zstd
+  visiblename: zstd
+  version: 1.3.3
+  origversion: 1.3.3-1.amzn2
   status: legacy
   summary: Zstd compression library
   licenses:
@@ -3973,18 +4216,6 @@
   summary: Zstd compression library
   maintainers:
     - packager@cloudlinux.com
-  licenses:
-    - BSD and GPLv2
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: zstd
-  visiblename: zstd
-  version: 1.3.3
-  origversion: 1.3.3-1.amzn2
-  status: legacy
-  summary: Zstd compression library
   licenses:
     - BSD and GPLv2
   categories:
@@ -4104,23 +4335,19 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: hpux_11_31
-  subrepo: hppa_32
-  srcname: zstd
-  binname: zstd
+- repo: nix_stable_26_11
+  srcname: nginxModules.zstd
   visiblename: zstd
-  version: 1.4.5
+  version: 0.1.1
   origversion: null
   status: legacy
-  vulnerable: true
-- repo: hpux_11_31
-  subrepo: ia64_64
-  srcname: zstd
-  binname: zstd
-  visiblename: zstd
-  version: 1.4.5
-  origversion: null
-  status: legacy
+  summary: Nginx modules for the Zstandard compression
+  maintainers:
+    - sandro.jaeckel@gmail.com
+  licenses:
+    - BSD-2-Clause
+  categories:
+    - nginxModules
   vulnerable: true
 - repo: nix_unstable
   srcname: nginxModules.zstd
@@ -4243,23 +4470,6 @@
     - Unspecified
   vulnerable: true
 - repo: ubuntu_16_04
-  subrepo: xenial/universe
-  srcname: libzstd
-  binnames:
-    - libzstd-dev
-    - libzstd0
-    - zstd
-  visiblename: libzstd
-  version: 0.5.1
-  origversion: 0.5.1-1
-  status: legacy
-  maintainers:
-    - debian-med-packaging@lists.alioth.debian.org
-    - spam@kdmurray.id.au
-  categories:
-    - universe/misc
-  vulnerable: true
-- repo: ubuntu_16_04
   subrepo: xenial-updates/main
   srcname: libzstd
   binnames:
@@ -4277,26 +4487,22 @@
   categories:
     - misc
   vulnerable: true
-- repo: ubuntu_18_04
-  subrepo: bionic-updates/main
+- repo: ubuntu_16_04
+  subrepo: xenial/universe
   srcname: libzstd
   binnames:
-    - libzstd1-dev
     - libzstd-dev
-    - libzstd1
-    - libzstd1-udeb
+    - libzstd0
     - zstd
   visiblename: libzstd
-  version: 1.3.3
-  origversion: 1.3.3+dfsg-2ubuntu1.2
-  status: outdated
+  version: 0.5.1
+  origversion: 0.5.1-1
+  status: legacy
   maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - alex@biotec.tu-dresden.de
-    - kdmfoss@gmail.com
-    - osallou@debian.org
+    - debian-med-packaging@lists.alioth.debian.org
+    - spam@kdmurray.id.au
   categories:
-    - misc
+    - universe/misc
   vulnerable: true
 - repo: ubuntu_18_04
   subrepo: bionic/main
@@ -4310,6 +4516,27 @@
   visiblename: libzstd
   version: 1.3.3
   origversion: 1.3.3+dfsg-2ubuntu1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - alex@biotec.tu-dresden.de
+    - kdmfoss@gmail.com
+    - osallou@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: ubuntu_18_04
+  subrepo: bionic-updates/main
+  srcname: libzstd
+  binnames:
+    - libzstd1-dev
+    - libzstd-dev
+    - libzstd1
+    - libzstd1-udeb
+    - zstd
+  visiblename: libzstd
+  version: 1.3.3
+  origversion: 1.3.3+dfsg-2ubuntu1.2
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
