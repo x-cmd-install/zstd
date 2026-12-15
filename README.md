@@ -14,14 +14,14 @@ x install zstd
 
 ## Code insight
 
-Total: **126,868** lines of code across **428** files in the top 5 languages.
+Total: **126,943** lines of code across **429** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 85,272 | 17,100 | 13,959 | 151 |
-| CHeader | 12,889 | 12,227 | 3,192 | 117 |
+| C | 85,332 | 17,129 | 13,962 | 151 |
+| CHeader | 12,860 | 12,227 | 3,185 | 117 |
 | VisualStudioProject | 6,030 | 0 | 0 | 15 |
-| Sh | 5,770 | 1,242 | 1,221 | 131 |
+| Sh | 5,814 | 1,246 | 1,230 | 132 |
 | Python | 3,439 | 306 | 535 | 14 |
 
 ## OpenSSF Scorecard
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.6.0` (2026-11-23)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-15
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 28,575 · **Forks**: 2,764 · **Open issues**: 1,648 · **Contributors**: 434
+- **Stars**: 28,505 · **Forks**: 2,768 · **Open issues**: 1,648 · **Contributors**: 437
 
 ## Totals (cumulative)
 
-- **Releases**: 69 · **Merged PRs**: 2755 · **Open PRs**: 189 · **Closed issues**: 1462 · **Open issues**: 186 · **Commits**: 11842
+- **Releases**: 69 · **Merged PRs**: 2762 · **Open PRs**: 185 · **Closed issues**: 1465 · **Open issues**: 183 · **Commits**: 11856
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-15 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-17 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-19 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-24 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-15 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-16 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-16 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-18 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-20 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-25 | 2 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for zstd lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:04:01Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:16:30Z._
