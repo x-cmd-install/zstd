@@ -14,13 +14,13 @@ x install zstd
 
 ## Code insight
 
-Total: **139,066** lines of code across **453** files in the top 5 languages.
+Total: **139,504** lines of code across **453** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | C | 85,936 | 17,198 | 14,013 | 151 |
 | CHeader | 12,877 | 12,230 | 3,187 | 117 |
-| Lean | 10,703 | 1,603 | 480 | 29 |
+| Lean | 11,141 | 1,834 | 523 | 29 |
 | Sh | 6,235 | 1,357 | 1,283 | 141 |
 | VisualStudioProject | 6,030 | 0 | 0 | 15 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.6.0` (2026-11-23)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-19
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 28,517 · **Forks**: 2,776 · **Open issues**: 1,651 · **Contributors**: 442
+- **Stars**: 28,522 · **Forks**: 2,780 · **Open issues**: 1,652 · **Contributors**: 442
 
 ## Totals (cumulative)
 
-- **Releases**: 69 · **Merged PRs**: 2777 · **Open PRs**: 184 · **Closed issues**: 1471 · **Open issues**: 180 · **Commits**: 11877
+- **Releases**: 69 · **Merged PRs**: 2780 · **Open PRs**: 182 · **Closed issues**: 1472 · **Open issues**: 180 · **Commits**: 11880
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-19 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-19 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-21 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-23 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-28 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-19 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-20 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-20 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-22 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-24 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-29 | 2 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for zstd lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:15:55Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:08:05Z._
