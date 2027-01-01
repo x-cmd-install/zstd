@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 28,604 · **Forks**: 2,802 · **Open issues**: 1,659 · **Contributors**: 441
+- **Stars**: 28,609 · **Forks**: 2,806 · **Open issues**: 1,661 · **Contributors**: 441
 
 ## Totals (cumulative)
 
-- **Releases**: 69 · **Merged PRs**: 2786 · **Open PRs**: 200 · **Closed issues**: 1474 · **Open issues**: 185 · **Commits**: 11889
+- **Releases**: 69 · **Merged PRs**: 2786 · **Open PRs**: 210 · **Closed issues**: 1474 · **Open issues**: 187 · **Commits**: 11889
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-11-01 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-10-02 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-04 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-05 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-10 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-02 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-03 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-05 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-06 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-11 | 2 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for zstd lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:18:02Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:47:10Z._
